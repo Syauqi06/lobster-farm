@@ -85,6 +85,7 @@ p, li { text-wrap: pretty; }
 .hero-photo > span { color: transparent; }
 .floating-card { position: absolute; inset-inline-end: -1.5rem; inset-block-end: 2rem; width: min(280px, 75%); display: flex; align-items: center; gap: .75rem; background: white; border-radius: 1rem; padding: 1rem; box-shadow: var(--shadow); }
 .floating-icon { flex: 0 0 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; background: #e5f5e9; color: var(--green); font-size: 1.35rem; }
+.floating-icon img { display: block; inline-size: 100%; block-size: 100%; object-fit: contain; }
 .floating-card strong, .floating-card small { display: block; }
 .floating-card strong { font-size: .86rem; }
 .floating-card small { color: var(--muted); font-size: .72rem; }
