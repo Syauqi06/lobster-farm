@@ -93,6 +93,9 @@ p, li { text-wrap: pretty; }
 .about-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(2rem, 8vw, 7rem); align-items: start; }
 .about-owner { margin: clamp(1.5rem, 3vw, 2rem) 0 0; }
 .about-owner img { display: block; inline-size: 100%; block-size: auto; aspect-ratio: 1354 / 1162; object-fit: contain; border-radius: 1.25rem; background: var(--tint); }
+@media (min-width: 901px) {
+  .about-owner img { inline-size: min(100%, 14rem); margin-inline: auto; }
+}
 .about-copy { max-inline-size: 60ch; color: var(--muted); font-size: var(--font-base); }
 .about-copy p { margin-block-start: 0; }
 .text-link { display: inline-flex; gap: .5rem; align-items: center; color: var(--green); font-weight: 800; }
@@ -192,6 +195,7 @@ p, li { text-wrap: pretty; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+  .nav-menu { transition-delay: 0s !important; }
   .reveal { opacity: 1; transform: none; }
 }
 @media (pointer: coarse) {
@@ -215,8 +219,8 @@ p, li { text-wrap: pretty; }
 }
 @media (max-width: 900px) {
   .nav-toggle { display: block; }
-  .nav-menu { position: fixed; inset-block-start: clamp(4.25rem, 6vw, 4.875rem); inset-inline: 0; display: none; max-block-size: calc(100dvh - clamp(4.25rem, 6vw, 4.875rem)); overflow-y: auto; overscroll-behavior: contain; background: white; border-top: 1px solid var(--line); flex-direction: column; align-items: stretch; gap: 0; padding: 1rem var(--container-gutter) 1.5rem; }
-  .nav-menu.open { display: flex; }
+  .nav-menu { position: fixed; inset-block-start: clamp(4.25rem, 6vw, 4.875rem); inset-inline: 0; display: flex; visibility: hidden; max-block-size: calc(100dvh - clamp(4.25rem, 6vw, 4.875rem)); overflow-y: auto; overscroll-behavior: contain; background: white; border-top: 1px solid var(--line); flex-direction: column; align-items: stretch; gap: 0; padding: 1rem var(--container-gutter) 1.5rem; opacity: 0; pointer-events: none; transform: translateY(-.5rem); transition: opacity .2s ease, transform .2s ease, visibility 0s linear .2s; }
+  .nav-menu.open { visibility: visible; opacity: 1; pointer-events: auto; transform: translateY(0); transition-delay: 0s; }
   .nav-menu > a { padding: .65rem .25rem; }
   .nav-menu .button { margin-top: .75rem; }
   .hero { min-block-size: auto; }
