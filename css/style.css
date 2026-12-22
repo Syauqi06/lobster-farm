@@ -162,6 +162,7 @@ p, li { text-wrap: pretty; }
 .contact-details { display: grid; gap: .65rem; }
 .contact-row { min-block-size: 72px; display: flex; align-items: center; gap: .8rem; background: white; border: 1px solid var(--line); border-radius: .85rem; padding: .8rem 1rem; }
 .contact-row > span { flex: 0 0 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; background: #e5f5e9; color: var(--green); font-size: .68rem; font-weight: 800; }
+.contact-icon svg { width: 22px; height: 22px; fill: currentColor; }
 .contact-row small, .contact-row strong { display: block; }
 .contact-row small { color: var(--muted); }
 .map-card { min-block-size: 430px; overflow: hidden; border: 8px solid white; border-radius: 1.25rem; box-shadow: var(--shadow); }
