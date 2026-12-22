@@ -91,6 +91,8 @@ p, li { text-wrap: pretty; }
 .section { padding-block: var(--section-space); }
 .section-tint { background: var(--tint); }
 .about-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(2rem, 8vw, 7rem); align-items: start; }
+.about-owner { margin: clamp(1.5rem, 3vw, 2rem) 0 0; }
+.about-owner img { display: block; inline-size: 100%; block-size: auto; aspect-ratio: 1354 / 1162; object-fit: contain; border-radius: 1.25rem; background: var(--tint); }
 .about-copy { max-inline-size: 60ch; color: var(--muted); font-size: var(--font-base); }
 .about-copy p { margin-block-start: 0; }
 .text-link { display: inline-flex; gap: .5rem; align-items: center; color: var(--green); font-weight: 800; }
